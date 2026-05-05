@@ -36,3 +36,21 @@ function App() {
 }
 
 export default App;
+
+// import React from 'react'
+// import PlaceContex from './component/PlaceContex'
+// import Home from './component/Home'
+// import About from './component/About'
+
+// const App = () => {
+//   return (
+//     <div>
+//       <PlaceContex>
+//         <Home/>
+//         <About/>
+//       </PlaceContex>
+//     </div>
+//   )
+// }
+
+// export default App

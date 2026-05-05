@@ -1,4 +1,5 @@
 import React from "react";
+import Title from "./Title";
 
 const features = [
   {
@@ -24,12 +25,15 @@ const features = [
 ];
 
 const AboutUs = () => {
+  const title ="About us suthar"
   return (
     <section id="about" className="relative  py-20 px-6 lg:px-20 overflow-x-hidden">
    
       <h1 className="absolute top-10 left-10 text-[120px] font-bold text-gray-200 mb-20 opacity-50 select-none hidden lg:block">
         ABOUT US
       </h1>
+
+      {/* <Title title={title}/> */}
 
       <div className="max-w-7xl mx-auto grid lg:grid-cols-2 gap-12 items-start relative z-10 mt-24">
       
